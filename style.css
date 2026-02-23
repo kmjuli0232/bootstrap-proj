@@ -1,0 +1,970 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-brand {
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar-nav {
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar {
+  background-color: #09121c;
+  border: 1px solid black;
+}
+
+/* dropdown menu */
+.nav-link {
+  display: block;
+}
+
+.nav-link:hover {
+  cursor: pointer;
+  color: #247ac6 !important;
+}
+
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+  display: none;
+}
+
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+  cursor: pointer;
+}
+
+/* Main dropdown hover par open */
+.navbar .dropdown:hover > .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+/* Deep dropdown hover par open */
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Deep dropdown positioning fix */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+}
+
+/* badge */
+.badge {
+  border: 2px solid #101f32;
+  padding: 9px 16px !important;
+  border-radius: 20px !important;
+  background-color: #060c13;
+}
+
+.hero-badge {
+  margin-bottom: 10px;
+}
+
+.hero {
+  padding: 80px 0;
+  background-color: #020b18;
+}
+
+.hero-text h1 {
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  transition: transform 0.2s ease;
+}
+
+.hero-btns .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  z-index: 1;
+  font-family: "Montserrat", sans-serif;
+  text-transform: capitalize;
+  padding: 19px 15px 15px 17px;
+}
+
+.btn:hover {
+  transform: translatey(-2px);
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 300px;
+  margin: auto;
+  display: block;
+}
+
+/* about section */
+
+@media (max-width: 768px) {
+  /* hero-section */
+
+  .hero {
+    padding: 40px 15px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 50px;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Montserrat, sans-serif;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-btns button {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .hero-img {
+    margin-top: 30px;
+  }
+}
+
+/* about part */
+
+.about {
+  /* border: 2px solid red ; */
+  padding: 60px 0;
+  background-color: #0b1727;
+}
+
+.section-badge {
+  display: inline-block;
+  padding: 9px 21px;
+  border-radius: 20px;
+  color: #208bf4;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  background-color: #0f253b;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-family: Montserrat, sans-serif;
+  color: #ffffff;
+}
+
+.about .lead {
+  font-size: 19px !important;
+  line-height: 1.7 !important;
+  margin-bottom: 32px !important;
+  font-weight: 400 !important;
+  color: #ebdfdf;
+}
+
+.col .content-wrapper {
+  border: 2px solid black;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #625f5f;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #208bf4;
+  background: #101c2d;
+}
+
+.stat-item p {
+  color: #ebdfdf;
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+  text-transform: capitalize !important;
+}
+
+/* feature-row */
+
+.feature-row {
+  flex-direction: column !important;
+  gap: 24px;
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #214263;
+  background-color: #0b1a29;
+  border-radius: 6px;
+}
+
+.feature-icon i {
+  transform: scale(1.5);
+  color: #208bf4;
+}
+
+.feature-content {
+  padding-left: 10px !important;
+}
+
+.feature-content h4 {
+  font-family: sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.feature-content p {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #ebdfdf;
+}
+
+.service-group {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.service-group .btn {
+  padding: 10px 26px 13px 25px;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.btn-secondary {
+  background-color: transparent !important;
+  color: #6c757d !important;
+  border: 2px solid #6c757d !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-secondary:hover {
+  color: #0d6efd !important;
+  /* Bootstrap blue */
+  border-color: #0d6efd !important;
+  background-color: transparent !important;
+  /* background change nahi hoga */
+}
+
+.btn-primary {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.btn-primary i {
+  transition: transform 0.3s ease;
+}
+
+/* hover effect */
+.btn-primary:hover {
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.6);
+  /* blue shadow */
+}
+
+.btn-primary:hover i {
+  transform: translateX(5px);
+  /* icon right move */
+}
+
+/* image prt */
+.image-stack {
+  position: relative;
+  width: 100%;
+  height: 600px !important;
+}
+
+.image-card {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image-card img {
+  width: 100%;
+  display: block;
+  height: auto;
+  object-fit: cover;
+}
+
+.image-stack .image-card:first-child {
+  width: 90%;
+  top: 30px;
+  left: 37px;
+  z-index: 1;
+  box-shadow: 0 12px 30px #5d5656;
+}
+
+.image-stack .image-secondry {
+  width: 47%;
+  bottom: 60px;
+
+  z-index: 2;
+  box-shadow: 0 0px 30px rgb(132, 128, 128);
+  border: 4px solid black;
+}
+
+.floating-badge {
+  position: absolute;
+  top: 43%;
+  left: 77%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 216px;
+  padding: 15px;
+  border-radius: 11px;
+  background: #101c2d;
+  box-shadow: 0px 0px 20px 0px white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  z-index: 3;
+}
+
+.icon-badge {
+  width: 50px;
+  height: 50px;
+  background-color: #0f6cca;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.icon-badge i {
+  color: white;
+  font-size: 20px;
+}
+
+.span-badge h4 {
+  font-size: 16px;
+  color: #fff;
+  margin: 0;
+  text-transform: capitalize !important;
+}
+
+.span-badge p {
+  font-size: 13px;
+  color: #ccc;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .floating-badge {
+    top: 70%;
+    width: 90%;
+  }
+}
+
+/*✨ service section */
+
+.service {
+  /* border: 2px solid blue; */
+  padding: 60px 0px;
+  background-color: #020b18;
+}
+
+.section-tital {
+  text-align: center;
+}
+.service .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.section-tital h2 {
+  background: #092b45e0;
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  display: inline-block;
+  color: #2196f3;
+  border-radius: 45px;
+  margin: 0;
+  padding: 8px 20px;
+  letter-spacing: 1px;
+  font-family:
+    "Roboto",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans",
+    "Liberation Sans",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    "Noto Color Emoji";
+}
+
+.section-tital div {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 10px 0 0 0;
+  color: white;
+  padding-bottom: 39px;
+  /* padding-bottom: 30px !important; */
+  font-family: "Montserrat", sans-serif;
+}
+
+.section-tital .description-title {
+  color: #0d6efd;
+}
+
+/* end service title */
+.section-intro {
+  margin-bottom: 48px;
+}
+
+.service .col-lg-4 {
+  display: flex;
+}
+.service .card {
+  width: 100%;
+}
+.section-intro .intro-tital {
+  font-size: 33px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.01em;
+  margin-bottom: 16px;
+}
+
+.section-intro .intro-text {
+  color: #9e9e9e;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.btn-view-all {
+  font-size: 17px;
+  font-weight: 500;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.btn-view-all i {
+  transition: transform 0.03s ease;
+  line-height: 2;
+}
+
+.btn-view-all:hover i {
+  cursor: pointer;
+  transform: translateX(3px);
+}
+
+/* CARD ko reference banao */
+.card {
+  position: relative;
+  padding-top: 70px;
+  border: none !important;
+  background-color: #141e2b !important;
+  border-radius: 17px !important;
+  cursor: pointer;
+  border: 1px solid black !important;
+}
+
+/* ICON top-left */
+.icon {
+  position: absolute;
+  top: 31px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  /* background: #208bf4; */
+  background-color: #2b649d3d !important;
+}
+
+/* Popular badge top-right */
+.badge-popular {
+  position: absolute;
+  top: 31px;
+  right: 15px;
+  background: #ff8e53 !important;
+  border-radius: 37px !important;
+  padding: 4px 12px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* icon size */
+.icon i {
+  transform: scale(1.5);
+  color: #0f6ccabc;
+}
+
+/* list styling */
+.list {
+  margin-bottom: 36px;
+}
+
+.item {
+  margin-bottom: 11px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #fafdff;
+}
+
+.item i {
+  color: #0f6cca;
+}
+
+.card-title {
+  font-size: 25px !important;
+  font-weight: 700 !important;
+  font-family: Montserrat, sans-serif !important;
+  margin-bottom: 20px !important;
+  margin-top: 79px;
+}
+
+.card-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #fafdff;
+  margin-bottom: 30px;
+}
+
+.card-body a {
+  text-decoration: none;
+}
+
+.bg-light {
+  border-radius: 16px;
+}
+
+.service .card {
+  background-color: #141e2b !important;
+  color: white;
+  border: 1px solid #1f2a3a !important;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-9px);
+  background-color: #0f6cca;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0, 16) !important;
+  border-color: #0d6efd !important;
+}
+
+.service .card:hover .icon {
+  background: #0f6cca !important;
+}
+
+.service .card:hover .icon i {
+  color: white;
+}
+
+.service .card a i {
+  transition: transform 0.3s ease;
+}
+
+.service .card:hover a i {
+  transform: translateX(5px);
+}
+
+/*  service-banner styling */
+.service-banner {
+  margin-top: 39px;
+  padding: 41px 59px;
+  border-radius: 34px;
+  background: #208bf4;
+  position: relative;
+}
+
+.ready-part {
+  display: inline-block;
+  margin-top: 15px;
+  margin-bottom: 17px;
+  padding: 6px 17px !important;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: capitalize;
+  color: white;
+  background-color: #64b5f6c4;
+  font-family:
+    "Roboto",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans",
+    "Liberation Sans",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    "Noto Color Emoji";
+}
+
+.service-banner h3 {
+  font-size: 28px !important;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+}
+
+.service-banner p {
+  font-size: 16px;
+  margin-bottom: 0;
+  color: #ffffff;
+  letter-spacing: 1.6;
+}
+
+/* button styling for banner*/
+.service-banner .btn {
+  text-decoration: none;
+  padding: 10px 36px !important;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 15px;
+  color: #0d6efd;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.service-banner .btn-light:hover {
+  cursor: pointer;
+  transform: translateY(-3px);
+  color: #0d6efd !important;
+}
+
+.service-banner .btn-secondary {
+  text-decoration: none;
+  padding: 10px !important;
+  border-radius: 9px;
+  font-size: 17px;
+  font-weight: 500;
+  background: white;
+  text-transform: capitalize;
+  text-align: center;
+  border: 1px solid white !important;
+  color: white !important;
+}
+
+.service-banner .btn-secondary:hover {
+  background-color: #2196f3 !important;
+}
+
+/* ✨portfolio styling */
+
+.portfolio {
+  border: 2px solid blue;
+  padding: 60px 0px;
+  background-color: #020b18;
+}
+
+.portfolio-tital {
+  text-align: center;
+}
+
+.portfolio-tital h2 {
+  background: #092b45e0;
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  display: inline-block;
+  color: #2196f3;
+  border-radius: 45px;
+  margin: 0;
+  padding: 8px 20px;
+  letter-spacing: 1px;
+  font-family:
+    "Roboto",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans",
+    "Liberation Sans",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    "Noto Color Emoji";
+}
+
+.portfolio-tital div {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 10px 0 0 0;
+  color: white;
+  padding-bottom: 39px;
+  /* padding-bottom: 30px !important; */
+  font-family: "Montserrat", sans-serif;
+}
+
+/* prodtfolio container styleing */
+
+/* list style */
+.portfolio-content .list-group {
+  display: flex !important;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  margin-bottom: 38px;
+  list-style: none !important;
+}
+
+.list-group li {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #fafdff;
+  background-color: #141e2b;
+  transition: all 0.2s;
+  z-index: 2;
+  cursor: pointer;
+  color: whitesmoke;
+  font-family:
+    "Roboto",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans",
+    "Liberation Sans",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    "Noto Color Emoji";
+}
+
+.portfolio-content .list-group li:hover {
+  color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* portfolio card style  */
+.card-body .data {
+  display: flex;
+  justify-content: space-between;
+}
+.card-body .catagori {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2196f3;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.card-body .year {
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+.cart-title {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  margin-bottom: 12px !important;
+  color: #ffffff;
+  line-height: 1.3 !important;
+  letter-spacing: -0.01em !important;
+}
+.card-body .card-text {
+  font-size: 14px !important;
+  color: #fafdff !important;
+
+  margin-bottom: 16px !important;
+  line-height: 1.6 !important;
+}
+
+.card-topic span {
+  border: 1px solid #2196f37a;
+  color: #2196f3;
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: #03a9f430;
+  font-size: 12px;
+  font-weight: 500;
+}
+.card-topic {
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  display: flex;
+}
+.card-body a {
+  color: #fafdff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.card img {
+  width: 100%;
+  height: 200px !important;
+  object-fit: cover !important;
+  border-radius: 18px 18px 0 0 !important;
+  transition: transform 0.3s ease;
+}
+
+/* Card hover effect */
+.card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  padding-top: 0 !important;
+  border: 1px solid #bbdefb70;
+  border-radius: 18px 18px 0 0;
+  background: #2196f324;
+}
+
+.card:hover {
+  background-color: #0d6efd1a; /* light blue background */
+  box-shadow: 0 8px 20px rgba(13, 110, 253, 0.4); /* blue shadow */
+}
+
+/* Optional: Buttons color effect inside card */
+.card .btn {
+  transition: all 0.3s ease;
+}
+
+.card .btn:hover {
+  background-color: #0d6efd;
+  color: white;
+  transform: translateX(5px);
+}
+/* Right arrow hover par right side move */
+.view-project i {
+  display: inline-block;
+  transition: transform 0.3s ease; /* smooth movement */
+}
+
+.card:hover .view-project i {
+  transform: translateX(3px);
+}
+/* protfolio banner */
+.portfolio-banner {
+  margin-top: 39px;
+  padding: 41px 59px;
+  border-radius: 34px;
+  background: #208bf4;
+  position: relative;
+}
+.portfolio-banner h3 {
+  font-size: 28px !important;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+}
+
+.portfolio-banner p {
+  font-size: 16px;
+  margin-bottom: 0;
+  color: #ffffff;
+  letter-spacing: 1.6;
+}
+.portfolio .btn-secondary{
+  background-color: #0b1727 !important;
+  border: 1px solid skyblue !important;
+ color: #0d6efd !important;
+ padding: 12px 10px;
+}
+
+/* ✅section why us styling */
+
+
+.why-us {
+  border: 2px solid blue;
+  padding: 60px 0px;
+  background-color: #020b18;
+}
+
+.why-us-tital {
+  text-align: center;
+}
+
+.why-us-tital h2 {
+  background: #092b45e0;
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  display: inline-block;
+  color: #2196f3;
+  border-radius: 45px;
+  margin: 0;
+  padding: 8px 20px;
+  letter-spacing: 1px;
+  font-family:    "Roboto",    system-ui,    -apple-system,    "Segoe UI",    Roboto,    "Helvetica Neue",    Arial,    "Noto Sans",    "Liberation Sans",    sans-serif,    "Apple Color Emoji",    "Segoe UI Emoji",    "Segoe UI Symbol",    "Noto Color Emoji";
+
+}
+
+.why-us-tital div {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 10px 0 0 0;
+  color: white;
+  padding-bottom: 39px;
+  /* padding-bottom: 30px !important; */
+  font-family: "Montserrat", sans-serif;
+}
+.description-title{
+  color: #0d6efd;
+}
+ /* why us main part styling */
+ 
